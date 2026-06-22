@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cat Prediction</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="oracle-card" aria-labelledby="app-title">
+      <div class="badge">Calico Cat Oracle</div>
+      <h1 id="app-title">Cat Prediction</h1>
+      <p class="subtitle">Click the button or the card and let the cat answer your fate.</p>
+
+      <button id="predictBtn" class="predict-btn" type="button">Ask the Cat</button>
+
+      <div id="prediction" class="prediction" aria-live="polite">
+        The cat is stretching before it speaks...
+      </div>
+
+      <figure class="funny-picture" aria-label="A very funny and unrelated picture of a confused sandwich wizard">
+        <svg viewBox="0 0 420 240" role="img" aria-label="Confused sandwich wizard on a skateboard">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#fef3c7" />
+              <stop offset="100%" stop-color="#dbeafe" />
+            </linearGradient>
+            <linearGradient id="toast" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#d97706" />
+              <stop offset="100%" stop-color="#92400e" />
+            </linearGradient>
+            <filter id="wiggleShadow" x="-20%" y="-20%" width="140%" height="160%">
+              <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#1f1a17" flood-opacity="0.18" />
+            </filter>
+          </defs>
+          <rect width="420" height="240" rx="26" fill="url(#sky)" />
+          <circle cx="350" cy="58" r="24" fill="#fde68a" opacity="0.9" />
+          <path d="M48 188c54-16 92-18 152-8s103 9 172-2" fill="none" stroke="#7c3aed" stroke-width="8" stroke-linecap="round" opacity="0.35" />
+          <g filter="url(#wiggleShadow)">
+            <rect x="138" y="64" width="118" height="86" rx="16" fill="url(#toast)" />
+            <rect x="148" y="74" width="98" height="68" rx="12" fill="#fef3c7" />
+            <circle cx="180" cy="102" r="8" fill="#1f1a17" />
+            <circle cx="222" cy="102" r="8" fill="#1f1a17" />
+            <path d="M178 124c12 10 32 10 44 0" fill="none" stroke="#1f1a17" stroke-width="6" stroke-linecap="round" />
+            <path d="M124 80l18 10M124 112l20-2M278 80l-18 10M278 112l-20-2" stroke="#1f1a17" stroke-width="6" stroke-linecap="round" />
+            <path d="M164 56c8-18 26-28 46-28s38 10 46 28" fill="none" stroke="#1f1a17" stroke-width="7" stroke-linecap="round" />
+            <path d="M176 48c6-8 14-12 18-12s12 4 18 12" fill="none" stroke="#1f1a17" stroke-width="5" stroke-linecap="round" />
+            <path d="M192 150c-26 18-44 42-52 68" fill="none" stroke="#1f1a17" stroke-width="8" stroke-linecap="round" />
+            <path d="M228 150c26 18 44 42 52 68" fill="none" stroke="#1f1a17" stroke-width="8" stroke-linecap="round" />
+            <circle cx="146" cy="214" r="18" fill="#1f1a17" />
+            <circle cx="266" cy="214" r="18" fill="#1f1a17" />
+            <path d="M130 214h152" fill="none" stroke="#111827" stroke-width="10" stroke-linecap="round" />
+            <path d="M192 184c-34 0-56 12-70 30" fill="none" stroke="#7c3aed" stroke-width="8" stroke-linecap="round" />
+            <path d="M228 184c34 0 56 12 70 30" fill="none" stroke="#7c3aed" stroke-width="8" stroke-linecap="round" />
+            <path d="M208 142l10 20-22 4z" fill="#facc15" />
+          </g>
+        </svg>
+        <figcaption>Absolutely unrelated, scientifically confusing, and deeply committed to being funny.</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
